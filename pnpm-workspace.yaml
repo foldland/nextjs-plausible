@@ -1,9 +1,6 @@
 minimumReleaseAge: 4320 # 3 days - same as renovate
 minimumReleaseAgeExclude:
   - "@foldland/*"
-  # Renovate security update: next@16.4.1 || 16.4.5
-  - next@16.4.1 || 16.4.5
-  # Security issues
 
 registries:
   default: https://registry.npmjs.org/
