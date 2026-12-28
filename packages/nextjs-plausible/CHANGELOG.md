@@ -3,7 +3,21 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 ---
-## [nextjs-plausible-v1.0.5](https://gitlab.fold.land/tools/nextjs-plausible/compare/nextjs-plausible-v1.0.4..nextjs-plausible-v1.0.5) - 2026-12-17
+## [nextjs-plausible-v1.0.6](https://gitlab.fold.land/tools/nextjs-plausible/compare/nextjs-plausible-v1.0.5..nextjs-plausible-v1.0.6) - 2026-12-28
+
+### 🔧 Chores
+
+- **(deps)** update all non-major dependencies - ([738eb47](https://gitlab.fold.land/tools/nextjs-plausible/commit/738eb47201b628ecd29a25d7b816d0149eb1edce)) - @renovate
+- **(deps)** update pnpm to v12.31.0 - ([3875ef8](https://gitlab.fold.land/tools/nextjs-plausible/commit/3875ef8a35e473b93bfb3e2e0290348b31087155)) - @renovate
+
+#### Statistics
+- 2 commit(s) contributed to the release.
+- 7 day(s) passed between the first and last commit.
+- 2 commit(s) parsed as conventional.
+- 0 linked issue(s) detected in commits.
+- 9 day(s) passed between releases.
+---
+## [nextjs-plausible-v1.0.5](https://gitlab.fold.land/tools/nextjs-plausible/compare/nextjs-plausible-v1.0.4..nextjs-plausible-v1.0.5) - 2026-12-19
 
 ### 🔧 Chores
 
@@ -20,7 +34,7 @@ All notable changes to this project will be documented in this file. See [conven
 - 37 day(s) passed between the first and last commit.
 - 7 commit(s) parsed as conventional.
 - 0 linked issue(s) detected in commits.
-- 42 day(s) passed between releases.
+- 44 day(s) passed between releases.
 ---
 ## [nextjs-plausible-v1.0.4](https://gitlab.fold.land/tools/nextjs-plausible/compare/nextjs-plausible-v1.0.3..nextjs-plausible-v1.0.4) - 2026-11-05
 
